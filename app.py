@@ -26,6 +26,14 @@ try:
 except ImportError:
     pass
 
+# 日本語フォント設定（Windows 環境対応）
+import matplotlib.font_manager as _fm
+_jp_fonts = ['Yu Gothic', 'Meiryo', 'MS Gothic', 'IPAGothic', 'Noto Sans CJK JP']
+for _f in _jp_fonts:
+    if any(_f.lower() in _font.name.lower() for _font in _fm.fontManager.ttflist):
+        matplotlib.rcParams['font.family'] = _f
+        break
+
 # ============================================================
 # 定数・スケジュール定義
 # ============================================================
@@ -360,11 +368,11 @@ def draw_heatmap(pcts: dict, n_sims: int) -> plt.Figure:
                       index=teams_sorted,
                       columns=[f"#{r}" for r in range(1, n_ranks + 1)])
 
-    fig, ax = plt.subplots(figsize=(14, 7))
+    fig, ax = plt.subplots(figsize=(13, 10))
     sns.heatmap(df, annot=True, fmt=".1f", cmap="YlGnBu",
                 ax=ax, cbar_kws={'label': 'Percentage (%)'},
                 linewidths=0.5, square=True,
-                annot_kws={'size': 12})
+                annot_kws={'size': 13})
 
     # 直通ライン（2位と3位の間）
     ax.axvline(x=N_DIRECT, color='gold', linewidth=2.5, linestyle='--')
@@ -617,7 +625,7 @@ print(url)
         st.pyplot(fig)
 
         buf = io.BytesIO()
-        fig.savefig(buf, format='png', dpi=150, bbox_inches='tight')
+        fig.savefig(buf, format='png', dpi=200, bbox_inches='tight')
         buf.seek(0)
         st.download_button(
             "📥 ヒートマップ画像をダウンロード (PNG)",

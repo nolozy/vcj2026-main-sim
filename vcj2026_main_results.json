@@ -1,0 +1,114 @@
+{
+  "W1-1": {
+    "winner": "CREST GAMING Zst",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 17
+  },
+  "W1-2": {
+    "winner": "FENNEL",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 13
+  },
+  "W1-3": {
+    "winner": "QT DIG∞",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 37,
+    "rnd_l": 31
+  },
+  "W1-4": {
+    "winner": "REJECT",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 35,
+    "rnd_l": 27
+  },
+  "W1-5": {
+    "winner": "FENNEL",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 27,
+    "rnd_l": 35
+  },
+  "W1-6": {
+    "winner": "RIDDLE ORDER",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 42,
+    "rnd_l": 26
+  },
+  "W2-1": {
+    "winner": "REJECT",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 13
+  },
+  "W2-2": {
+    "winner": "QT DIG∞",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 8
+  },
+  "W2-3": {
+    "winner": "REJECT",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 14
+  },
+  "W2-4": {
+    "winner": "RIDDLE ORDER",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 28,
+    "rnd_l": 31
+  },
+  "W2-5": {
+    "winner": "IGZIST",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 33,
+    "rnd_l": 21
+  },
+  "W2-6": {
+    "winner": "QT DIG∞",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 12
+  },
+  "W3-1": {
+    "winner": "Insomnia",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 37,
+    "rnd_l": 25
+  },
+  "W3-2": {
+    "winner": "REJECT",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 13
+  },
+  "W3-3": {
+    "winner": "QT DIG∞",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 27,
+    "rnd_l": 19
+  },
+  "W3-4": {
+    "winner": "IGZIST",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 12
+  }
+}

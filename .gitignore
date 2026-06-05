@@ -9,8 +9,6 @@ env/
 # Streamlit
 .streamlit/
 
-# 入力済み試合結果（各自のローカルデータ）
-vcj2026_main_results.json
 
 # OS
 .DS_Store
