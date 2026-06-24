@@ -88,7 +88,7 @@
     "map_w": 2,
     "map_l": 1,
     "rnd_w": 37,
-    "rnd_l": 25
+    "rnd_l": 24
   },
   "W3-2": {
     "winner": "REJECT",
@@ -110,5 +110,33 @@
     "map_l": 0,
     "rnd_w": 26,
     "rnd_l": 12
+  },
+  "W4-1": {
+    "winner": "REJECT",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 14
+  },
+  "W4-2": {
+    "winner": "CREST GAMING Zst",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 9
+  },
+  "W4-3": {
+    "winner": "RIDDLE ORDER",
+    "map_w": 2,
+    "map_l": 1,
+    "rnd_w": 35,
+    "rnd_l": 30
+  },
+  "W4-4": {
+    "winner": "FENNEL",
+    "map_w": 2,
+    "map_l": 0,
+    "rnd_w": 26,
+    "rnd_l": 18
   }
 }
