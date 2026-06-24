@@ -368,34 +368,26 @@ def draw_heatmap(pcts: dict, n_sims: int) -> plt.Figure:
                       index=teams_sorted,
                       columns=[f"#{r}" for r in range(1, n_ranks + 1)])
 
-    fig, ax = plt.subplots(figsize=(13, 10))
+    fig, ax = plt.subplots(figsize=(12, 7))
     sns.heatmap(df, annot=True, fmt=".1f", cmap="YlGnBu",
                 ax=ax, cbar_kws={'label': 'Percentage (%)'},
-                linewidths=0.5, square=True,
-                annot_kws={'size': 13})
+                linewidths=0.5, linecolor='white',
+                square=True,
+                annot_kws={'size': 12, 'weight': 'bold'})
 
-    # 直通ライン（2位と3位の間）
+    # Direct zone line (between rank 2 and 3)
     ax.axvline(x=N_DIRECT, color='gold', linewidth=2.5, linestyle='--')
-    # プレーオフライン（6位と7位の間）
+    # Playoff zone line (between rank 6 and 7)
     ax.axvline(x=N_PLAYOFF, color='crimson', linewidth=2.5, linestyle='--')
 
-    ax.text(N_DIRECT / 2, -0.5, '直通',
-            color='goldenrod', ha='center', fontsize=11, fontweight='bold',
-            transform=ax.get_xaxis_transform())
-    ax.text(N_DIRECT + (N_PLAYOFF - N_DIRECT) / 2, -0.5, 'プレーオフ',
-            color='steelblue', ha='center', fontsize=11, fontweight='bold',
-            transform=ax.get_xaxis_transform())
-    ax.text(N_PLAYOFF + (n_ranks - N_PLAYOFF) / 2, -0.5, '敗退',
-            color='gray', ha='center', fontsize=11,
-            transform=ax.get_xaxis_transform())
-
     ax.set_title(f"VCJ 2026 Split2 Main Stage - Final Standings % (n={n_sims:,})",
-                 fontsize=14, pad=16)
+                 fontsize=14, pad=16, fontweight='bold')
     ax.set_xlabel("Final Rank", fontsize=12, labelpad=8)
     ax.set_ylabel("")
-    ax.tick_params(axis='y', rotation=0)
+    ax.tick_params(axis='y', rotation=0, labelsize=11)
+    ax.tick_params(axis='x', labelsize=11)
 
-    plt.tight_layout(pad=4)
+    plt.tight_layout(pad=2)
     return fig
 
 
